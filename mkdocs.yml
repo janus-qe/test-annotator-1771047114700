@@ -1,0 +1,8 @@
+site_name: "test-annotator-1771047114700"
+site_description: "react app for annotator test"
+
+nav:
+  - Introduction: index.md
+
+plugins:
+  - techdocs-core
